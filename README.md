@@ -11,7 +11,7 @@
 I'm Yann, a full-stack developer who builds modern, performant applications. I try to blend robust backend logic with fluid frontend interfaces.
 
 - 🚀 Currently learning GPU programming (WebGPU/WGSL) to build even more immersive experiences.
-- 💻 My primary tools are **Python (FastAPI)** (and also Typescript itself) on the backend and **React/TypeScript** (with some Vue) on the frontend.²
+- 💻 My primary tools are **Python (FastAPI)** (and also Typescript itself) on the backend and **React/TypeScript** (with some Vue) on the frontend.
 - ☁️ I'm experienced in deploying and managing infrastructure with **Docker, Terraform, Hetzner and GCP**.
 
 ## > LATEST TRANSMISSION
