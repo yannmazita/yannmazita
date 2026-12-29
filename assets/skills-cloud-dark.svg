@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="152" viewBox="0 0 400 152">
+  <style>
+    :root { --foreground: #ece6db; --card: #20282f; --secondary: #2c363e; --border: #3d474f; --sea: #7fa6c2; }
+    .card { fill: var(--card); stroke: var(--border); }
+    .title { fill: var(--sea); font: 700 18px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .tag { fill: var(--secondary); }
+    .label { fill: var(--foreground); font: 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+  </style>
+  <path class="card" d="M0.5 0.5H399.5V151.5H12.5L0.5 139.5Z"/>
+  <text class="title" x="20" y="36">CLOUD &amp; DEVOPS</text>
+  <rect class="tag" x="20" y="56" width="299" height="20"/>
+  <text class="label" x="169.5" y="70" text-anchor="middle">Google Cloud (Associate Cloud Engineer)</text>
+  <rect class="tag" x="20" y="84" width="81" height="20"/>
+  <text class="label" x="60.5" y="98" text-anchor="middle">Terraform</text>
+  <rect class="tag" x="109" y="84" width="67" height="20"/>
+  <text class="label" x="142.5" y="98" text-anchor="middle">Ansible</text>
+  <rect class="tag" x="184" y="84" width="60" height="20"/>
+  <text class="label" x="214" y="98" text-anchor="middle">Docker</text>
+  <rect class="tag" x="252" y="84" width="118" height="20"/>
+  <text class="label" x="311" y="98" text-anchor="middle">GitHub Actions</text>
+  <rect class="tag" x="20" y="112" width="88" height="20"/>
+  <text class="label" x="64" y="126" text-anchor="middle">Cloudflare</text>
+</svg>

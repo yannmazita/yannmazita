@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="152" viewBox="0 0 400 152">
+  <style>
+    :root { --foreground: #404548; --card: #f3eadf; --secondary: #e1d4c3; --border: #c7c1b9; --sea: #324b59; }
+    .card { fill: var(--card); stroke: var(--border); }
+    .title { fill: var(--sea); font: 700 18px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .tag { fill: var(--secondary); }
+    .label { fill: var(--foreground); font: 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+  </style>
+  <path class="card" d="M0.5 0.5H399.5V151.5H12.5L0.5 139.5Z"/>
+  <text class="title" x="20" y="36">AI-ASSISTED ENGINEERING</text>
+  <rect class="tag" x="20" y="56" width="96" height="20"/>
+  <text class="label" x="68" y="70" text-anchor="middle">Claude Code</text>
+  <rect class="tag" x="124" y="56" width="74" height="20"/>
+  <text class="label" x="161" y="70" text-anchor="middle">OpenCode</text>
+  <rect class="tag" x="206" y="56" width="110" height="20"/>
+  <text class="label" x="261" y="70" text-anchor="middle">Agent harness</text>
+  <rect class="tag" x="20" y="84" width="154" height="20"/>
+  <text class="label" x="97" y="98" text-anchor="middle">Custom agent skills</text>
+  <rect class="tag" x="20" y="112" width="284" height="20"/>
+  <text class="label" x="162" y="126" text-anchor="middle">Shared agent instructions (AGENTS.md)</text>
+</svg>
