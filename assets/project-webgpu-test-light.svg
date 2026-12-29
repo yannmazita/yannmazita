@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="208" viewBox="0 0 400 208">
+  <style>
+    :root { --foreground: #404548; --card: #f3eadf; --secondary: #e1d4c3; --border: #c7c1b9; --sea: #324b59; }
+    .card { fill: var(--card); stroke: var(--border); }
+    .title { fill: var(--sea); font: 700 18px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .tag { fill: var(--secondary); }
+    .label { fill: var(--foreground); font: 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .text { fill: var(--foreground); font: 14px Inter, Helvetica, Arial, sans-serif; }
+    .link { fill: var(--foreground); font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .underline { stroke: var(--foreground); }
+  </style>
+  <path class="card" d="M0.5 0.5H399.5V207.5H12.5L0.5 195.5Z"/>
+  <text class="title" x="20" y="36">webgpu-test</text>
+  <text class="text" x="20" y="66">Testing bed for GPU programming: a custom game</text>
+  <text class="text" x="20" y="86">engine, built from scratch.</text>
+  <rect class="tag" x="20" y="102" width="88" height="20"/>
+  <text class="label" x="64" y="116" text-anchor="middle">TypeScript</text>
+  <rect class="tag" x="116" y="102" width="45" height="20"/>
+  <text class="label" x="138.5" y="116" text-anchor="middle">WGSL</text>
+  <rect class="tag" x="169" y="102" width="60" height="20"/>
+  <text class="label" x="199" y="116" text-anchor="middle">WebGPU</text>
+  <rect class="tag" x="237" y="102" width="96" height="20"/>
+  <text class="label" x="285" y="116" text-anchor="middle">Game Engine</text>
+  <rect class="tag" x="341" y="102" width="38" height="20"/>
+  <text class="label" x="360" y="116" text-anchor="middle">ECS</text>
+  <rect class="tag" x="20" y="130" width="67" height="20"/>
+  <text class="label" x="53.5" y="144" text-anchor="middle">Shaders</text>
+  <text class="link" x="20" y="188">Discover →</text>
+  <path class="underline" d="M20 194.5h84"/>
+</svg>

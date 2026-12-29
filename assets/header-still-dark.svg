@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="136" viewBox="0 0 480 136">
+  <style>
+    :root { --foreground: #ece6db; --muted: #a9b0b4; --sea: #7fa6c2; }
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .line { fill: var(--muted); font-size: 15px; }
+    .prompt { fill: var(--sea); }
+    .greeting { fill: var(--foreground); font-size: 40px; font-weight: 700; letter-spacing: -1px; }
+  </style>
+  <text class="line" x="131" y="20" xml:space="preserve"><tspan class="prompt">&gt; </tspan>Connecting to console...</text>
+  <text class="line" x="131" y="42" xml:space="preserve"><tspan class="prompt">&gt; </tspan>Authenticating...</text>
+  <text class="line" x="131" y="64" xml:space="preserve"><tspan class="prompt">&gt; </tspan>Connection established.</text>
+  <text class="greeting" x="240" y="120" text-anchor="middle" xml:space="preserve">Hello, friend.</text>
+</svg>
