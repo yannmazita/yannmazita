@@ -18,7 +18,7 @@
 ## HIGHLIGHTS
 
 <p align="center">
-  <a href="https://apexguessr.com"><img src="https://github.com/user-attachments/assets/3d40d442-837e-48ff-b8a7-0cb05c573909" width="400" alt="ApexGuessr demo" /></a>
+  <a href="https://apexguessr.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-apexguessr-dark.gif" /><img src="assets/demo-apexguessr-light.gif" width="400" alt="ApexGuessr demo" /></picture></a>
   <a href="https://apexguessr.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-apexguessr-dark.svg" /><img src="assets/project-apexguessr-light.svg" width="400" alt="apexguessr: Geoguessr-inspired, circuit-guessing web game. Runs on Cloud Run, Cloud SQL and Cloudflare. Built with React, TypeScript, Python, FastAPI, Postgres, Docker and Terraform." /></picture></a>
   <a href="https://github.com/yannmazita/webgpu-test"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-webgpu-test-dark.svg" /><img src="assets/project-webgpu-test-light.svg" width="400" alt="webgpu-test: testing bed for GPU programming, a custom game engine built from scratch with TypeScript, WGSL and WebGPU." /></picture></a>
   <a href="https://github.com/yannmazita/playlistworks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-playlistworks-dark.svg" /><img src="assets/project-playlistworks-light.svg" width="400" alt="playlistworks: playlist-driven music player, with a query language for instant dynamic playlists. Built with Python, QT/QML, SQLite, GStreamer and Mutagen." /></picture></a>
